@@ -3,14 +3,9 @@
   "rules": [
     {
       "domain": [
+        "sentry.hetzner.company",
         "incoming.telemetry.mozilla.org",
         "incoming-telemetry.thunderbird.net",
-        "dc.applicationinsights.azure.com",
-        "live.applicationinsights.azure.com",
-        "copilot-telemetry-service.githubusercontent.com",
-        "copilot-telemetry.githubusercontent.com",
-        "dc.services.visualstudio.com",
-        "rt.services.visualstudio.com",
         "sentry-ng.g.smailru.net",
         "srch-telemeter10.g.smailru.net",
         "sentry.dev-my.com",
@@ -22,6 +17,12 @@
         "stats.rustore.ru",
         "stats.telega.info",
         "stats.vk-portal.net",
+        "dc.applicationinsights.azure.com",
+        "live.applicationinsights.azure.com",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "dc.services.visualstudio.com",
+        "rt.services.visualstudio.com",
         "analytics.mobile.yandex.net",
         "log.strm.yandex.ru",
         "mc.yandex.com",
@@ -32,13 +33,17 @@
         "firebaselogging-pa.googleapis.com",
         "firebaselogging.googleapis.com",
         "update.crashlytics.com",
-        "sentry.mindbox.ru",
-        "sentry.popmechanic.ru",
         "sentry.iptv.rt.ru",
-        "sentry.hetzner.company"
+        "sentry.mindbox.ru",
+        "sentry.popmechanic.ru"
       ],
       "domain_suffix": [
         "adobestats.io",
+        "apptracer.ru",
+        "metrics.viqeo.tv",
+        "log.dzen.ru",
+        "analytics.vpc.duolingo.com",
+        "metrics.duolingo.com",
         "applicationinsights.io",
         "applicationinsights.net",
         "aria.ms",
@@ -50,9 +55,6 @@
         "collector.github.com",
         "browser.events.data.msn.cn",
         "browser.events.data.msn.com",
-        "apptracer.ru",
-        "metrics.viqeo.tv",
-        "log.dzen.ru",
         "appmetrica.yandex.com",
         "appmetrica.yandex.net",
         "appmetrica.yandex.ru",
@@ -65,9 +67,7 @@
         "webvisor.com",
         "webvisor.org",
         "yandex-metrica.ru",
-        "yandexmetrica.com",
-        "analytics.vpc.duolingo.com",
-        "metrics.duolingo.com"
+        "yandexmetrica.com"
       ]
     }
   ]
