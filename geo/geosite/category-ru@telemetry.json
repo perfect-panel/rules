@@ -3,24 +3,8 @@
   "rules": [
     {
       "domain": [
-        "analytics.mobile.yandex.net",
-        "log.strm.yandex.ru",
-        "mc.yandex.com",
-        "mc.yandex.net",
-        "mc.yango.com",
         "sentry.mindbox.ru",
         "sentry.popmechanic.ru",
-        "analytics-stage.wildberries.ru",
-        "analytics.wildberries.ru",
-        "marketplace-sentry.wb.ru",
-        "sentry.wb.ru",
-        "web-analytics.wildberries.ru",
-        "stats.avito.ru",
-        "sentry.ozon.ru",
-        "error-tracking.megamarket.tech",
-        "metrics.21-school.ru",
-        "sentry.sberauto.com",
-        "tracing-http.megamarket.tech",
         "sentry-ng.g.smailru.net",
         "srch-telemeter10.g.smailru.net",
         "sentry.dev-my.com",
@@ -32,12 +16,32 @@
         "stats.rustore.ru",
         "stats.telega.info",
         "stats.vk-portal.net",
+        "error-tracking.megamarket.tech",
+        "metrics.21-school.ru",
+        "sentry.sberauto.com",
+        "tracing-http.megamarket.tech",
+        "analytics.mobile.yandex.net",
+        "log.strm.yandex.ru",
+        "mc.yandex.com",
+        "mc.yandex.net",
+        "mc.yango.com",
         "sentry.iptv.rt.ru",
+        "sentry.x5.ru",
         "metrika.kontur.ru",
         "sentry.kontur.host",
-        "sentry.x5.ru"
+        "stats.avito.ru",
+        "sentry.ozon.ru",
+        "analytics-stage.wildberries.ru",
+        "analytics.wildberries.ru",
+        "marketplace-sentry.wb.ru",
+        "sentry.wb.ru",
+        "web-analytics.wildberries.ru"
       ],
       "domain_suffix": [
+        "apptracer.ru",
+        "metrics.viqeo.tv",
+        "log.dzen.ru",
+        "clickstream.sberbank.ru",
         "appmetrica.yandex.com",
         "appmetrica.yandex.net",
         "appmetrica.yandex.ru",
@@ -51,11 +55,7 @@
         "webvisor.org",
         "yandex-metrica.ru",
         "yandexmetrica.com",
-        "clickstream.sberbank.ru",
-        "clickstream.sberbank.ru",
-        "apptracer.ru",
-        "metrics.viqeo.tv",
-        "log.dzen.ru"
+        "clickstream.sberbank.ru"
       ]
     }
   ]
