@@ -3,10 +3,13 @@
   "rules": [
     {
       "domain_suffix": [
+        "casarte.com",
         "ehaier.com",
         "haier.com",
         "haier.net",
-        "haiersmarthomes.com"
+        "haiercash.com",
+        "haiersmarthomes.com",
+        "leader.com.cn"
       ]
     }
   ]
