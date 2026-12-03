@@ -14,10 +14,6 @@
         "target.vk.com"
       ],
       "domain_suffix": [
-        "ads-twitter.com",
-        "analytics.facebook.com",
-        "facebookads.com",
-        "pixel.facebook.com",
         "adv.vk.com",
         "analytics.vk.com",
         "ms.vk.com",
@@ -25,7 +21,11 @@
         "target.vk.ru",
         "vk-analytics.ru",
         "graph.instagram.com",
-        "graph-fallback.instagram.com"
+        "graph-fallback.instagram.com",
+        "ads-twitter.com",
+        "analytics.facebook.com",
+        "facebookads.com",
+        "pixel.facebook.com"
       ]
     }
   ]
