@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain": [
-        "copilot-telemetry-service.githubusercontent.com",
-        "copilot-telemetry.githubusercontent.com",
         "http-intake.logs.us5.datadoghq.com",
         "o1158394.ingest.us.sentry.io",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
         "browser-intake-datadoghq.com",
         "o207216.ingest.sentry.io",
         "o207216.ingest.us.sentry.io",
