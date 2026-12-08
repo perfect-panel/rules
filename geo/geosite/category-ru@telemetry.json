@@ -3,10 +3,16 @@
   "rules": [
     {
       "domain": [
+        "sentry.ozon.ru",
+        "analytics-stage.wildberries.ru",
+        "analytics.wildberries.ru",
+        "marketplace-sentry.wb.ru",
+        "sentry.wb.ru",
+        "web-analytics.wildberries.ru",
+        "stats.avito.ru",
+        "sentry.x5.ru",
         "metrika.kontur.ru",
         "sentry.kontur.host",
-        "sentry.mindbox.ru",
-        "sentry.popmechanic.ru",
         "sentry-ng.g.smailru.net",
         "srch-telemeter10.g.smailru.net",
         "sentry.dev-my.com",
@@ -18,26 +24,21 @@
         "stats.rustore.ru",
         "stats.telega.info",
         "stats.vk-portal.net",
-        "sentry.x5.ru",
-        "analytics.mobile.yandex.net",
-        "log.strm.yandex.ru",
-        "mc.yandex.com",
-        "mc.yandex.net",
-        "mc.yango.com",
-        "stats.avito.ru",
-        "sentry.ozon.ru",
-        "analytics-stage.wildberries.ru",
-        "analytics.wildberries.ru",
-        "marketplace-sentry.wb.ru",
-        "sentry.wb.ru",
-        "web-analytics.wildberries.ru",
+        "sentry.iptv.rt.ru",
+        "sentry.mindbox.ru",
+        "sentry.popmechanic.ru",
         "error-tracking.megamarket.tech",
         "metrics.21-school.ru",
         "sentry.sberauto.com",
         "tracing-http.megamarket.tech",
-        "sentry.iptv.rt.ru"
+        "analytics.mobile.yandex.net",
+        "log.strm.yandex.ru",
+        "mc.yandex.com",
+        "mc.yandex.net",
+        "mc.yango.com"
       ],
       "domain_suffix": [
+        "clickstream.sberbank.ru",
         "apptracer.ru",
         "metrics.viqeo.tv",
         "log.dzen.ru",
@@ -54,8 +55,7 @@
         "webvisor.com",
         "webvisor.org",
         "yandex-metrica.ru",
-        "yandexmetrica.com",
-        "clickstream.sberbank.ru"
+        "yandexmetrica.com"
       ]
     }
   ]
