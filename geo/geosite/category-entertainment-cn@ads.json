@@ -23,6 +23,17 @@
         "rtlog5-applog.fqnovel.com"
       ],
       "domain_suffix": [
+        "adbkwai.com",
+        "adkwai.com",
+        "adukwai.com",
+        "e.kuaishou.cn",
+        "e.kuaishou.com",
+        "click.hunantv.com",
+        "da.hunantv.com",
+        "da.mgtv.com",
+        "log.hunantv.com",
+        "log.v2.hunantv.com",
+        "res.hunantv.com",
         "click.gamersky.com",
         "ja.gamersky.com",
         "ja1.gamersky.com",
@@ -41,11 +52,7 @@
         "adbehavior.ximalaya.com",
         "adse.wsa.ximalaya.com",
         "adse.ximalaya.com",
-        "adbkwai.com",
-        "adkwai.com",
-        "adukwai.com",
-        "e.kuaishou.cn",
-        "e.kuaishou.com",
+        "log-upload.mihoyo.com",
         "ad-cdn.qingting.fm",
         "ad-cdn.qtfm.cn",
         "ad.qingting.fm",
@@ -55,14 +62,7 @@
         "apple.www.letv.com",
         "ark.letv.com",
         "dc.letv.com",
-        "g3.letv.com",
-        "log-upload.mihoyo.com",
-        "click.hunantv.com",
-        "da.hunantv.com",
-        "da.mgtv.com",
-        "log.hunantv.com",
-        "log.v2.hunantv.com",
-        "res.hunantv.com"
+        "g3.letv.com"
       ]
     }
   ]

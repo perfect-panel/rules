@@ -11,6 +11,7 @@
         "roovza.skadsdk.appsflyersdk.com"
       ],
       "domain_suffix": [
+        "webnovel.com",
         "bytedapm.com",
         "muscdn.com",
         "musical.ly",
@@ -44,8 +45,7 @@
         "tiktokcdn.com.edgesuite.net",
         "tiktokv.com.edgekey.net",
         "tiktokv.com.edgesuite.net",
-        "analytics.tiktok.com",
-        "webnovel.com"
+        "analytics.tiktok.com"
       ]
     }
   ]
