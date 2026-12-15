@@ -2,8 +2,10 @@
   "version": 2,
   "rules": [
     {
-      "domain_suffix": "okaapps.com",
-      "domain_regex": "^(.+\\.)*zh\\.okaapps\\.com$"
+      "domain_suffix": [
+        "okaapps.com",
+        "zh.okaapps.com"
+      ]
     }
   ]
 }

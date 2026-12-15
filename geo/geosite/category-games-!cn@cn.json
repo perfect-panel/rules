@@ -3,13 +3,12 @@
   "rules": [
     {
       "domain": [
-        "gog.qtlglb.com",
         "alibaba.cdn.steampipe.steamcontent.com",
         "lv.queniujq.cn",
-        "xz.pphimalayanrt.com"
+        "xz.pphimalayanrt.com",
+        "gog.qtlglb.com"
       ],
       "domain_suffix": [
-        "bluearchive-cn.com",
         "leagueoflegends.cn",
         "lpl.com.cn",
         "steamserver.net",
@@ -28,6 +27,9 @@
         "steamstatic.com.8686c.com",
         "steamchina.com",
         "gstore.val.manlaxy.com",
+        "yostar.cn",
+        "xboxlive.cn",
+        "bluearchive-cn.com",
         "legendofzelda.cn",
         "legendofzelda.com.cn",
         "miitomo.com.cn",
@@ -39,9 +41,7 @@
         "xn--mts47c3w9b1qr.cn",
         "mariokart.cn",
         "mariokart.com.cn",
-        "supermariobros.com.cn",
-        "yostar.cn",
-        "xboxlive.cn"
+        "supermariobros.com.cn"
       ],
       "domain_regex": [
         "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
