@@ -3,9 +3,6 @@
   "rules": [
     {
       "domain": [
-        "www.entrust.cn",
-        "cdn.globalsigncdn.com.cdn.cloudflare.net",
-        "crl.globalsign.net",
         "pki-goog.l.google.com",
         "c.pki.goog",
         "i.pki.goog",
@@ -20,7 +17,10 @@
         "ocsp.apple.com",
         "ocsp2.apple.com",
         "valid.apple.com",
-        "valid.origin-apple.com.akadns.net"
+        "valid.origin-apple.com.akadns.net",
+        "www.entrust.cn",
+        "cdn.globalsigncdn.com.cdn.cloudflare.net",
+        "crl.globalsign.net"
       ],
       "domain_suffix": [
         "oemssl.cn",
@@ -33,9 +33,9 @@
         "globalsign.cn",
         "globalsign.com",
         "globalsigncdn.com",
+        "sslcom.cn",
         "dcocsp.cn",
-        "digicert.cn",
-        "sslcom.cn"
+        "digicert.cn"
       ]
     }
   ]

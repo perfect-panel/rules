@@ -27,16 +27,6 @@
         "adashx.ut.ele.me",
         "h-adashx.ut.ele.me",
         "v6-adashx.ut.ele.me",
-        "adashx.ut.youku.com",
-        "e.stat.ykimg.com",
-        "h-adashx.ut.youku.com",
-        "lstat.youku.com",
-        "p-log.ykimg.com",
-        "passport-log.youku.com",
-        "s-adashx.ut.youku.com",
-        "stat.youku.com",
-        "statis.api.3g.youku.com",
-        "v6-adashx.ut.youku.com",
         "adash-emas.cn-hangzhou.aliyuncs.com",
         "adash.man.aliyuncs.com",
         "v6-adashx.ut.cainiao.com",
@@ -49,7 +39,17 @@
         "cnlogs.umengcloud.com",
         "plbslog.umeng.com",
         "ulogs.umeng.com",
-        "ulogs.umengcloud.com"
+        "ulogs.umengcloud.com",
+        "adashx.ut.youku.com",
+        "e.stat.ykimg.com",
+        "h-adashx.ut.youku.com",
+        "lstat.youku.com",
+        "p-log.ykimg.com",
+        "passport-log.youku.com",
+        "s-adashx.ut.youku.com",
+        "stat.youku.com",
+        "statis.api.3g.youku.com",
+        "v6-adashx.ut.youku.com"
       ]
     }
   ]
