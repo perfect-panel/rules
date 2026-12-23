@@ -9,7 +9,6 @@
       "domain_suffix": [
         "lfai.foundation",
         "linuxfoundation.org",
-        "linux.org",
         "openjsf.org",
         "amp.dev",
         "ampproject.com",
@@ -21,7 +20,8 @@
         "jqueryui.com",
         "mochajs.org",
         "nodejs.org",
-        "kernel.org"
+        "kernel.org",
+        "linux.org"
       ]
     }
   ]
