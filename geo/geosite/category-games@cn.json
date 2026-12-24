@@ -9,9 +9,8 @@
         "gog.qtlglb.com"
       ],
       "domain_suffix": [
-        "xboxlive.cn",
-        "bluearchive-cn.com",
-        "yostar.cn",
+        "leagueoflegends.cn",
+        "lpl.com.cn",
         "legendofzelda.cn",
         "legendofzelda.com.cn",
         "miitomo.com.cn",
@@ -40,8 +39,9 @@
         "steamstatic.com.8686c.com",
         "steamchina.com",
         "gstore.val.manlaxy.com",
-        "leagueoflegends.cn",
-        "lpl.com.cn"
+        "xboxlive.cn",
+        "bluearchive-cn.com",
+        "yostar.cn"
       ],
       "domain_regex": [
         "^.+-mihayo\\.akamaized\\.net$",

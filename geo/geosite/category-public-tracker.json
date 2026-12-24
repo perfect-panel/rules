@@ -192,7 +192,14 @@
         "tracker.zum.bi",
         "ttk2.nbaonlineservice.com",
         "udp-tracker.shittyurl.org",
-        "xtremewrestlingtorrents.net"
+        "xtremewrestlingtorrents.net",
+        "dht.ftorrent.com",
+        "dht.libtorrent.org",
+        "dht.transmissionbt.com",
+        "dht.wifi.pps.univ-paris-diderot.fr",
+        "router.bittorrent.com",
+        "router.bt.ouinet.work",
+        "router.utorrent.com"
       ],
       "domain_suffix": [
         "nyaatracker.com",
