@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain": [
-        "incoming.telemetry.mozilla.org",
-        "incoming-telemetry.thunderbird.net"
+        "incoming-telemetry.thunderbird.net",
+        "incoming.telemetry.mozilla.org"
       ]
     }
   ]

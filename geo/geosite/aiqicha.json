@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "aiqicha.baidu.com",
         "aiqicha.cn",
-        "aiqicha.com",
-        "aiqicha.baidu.com"
+        "aiqicha.com"
       ]
     }
   ]

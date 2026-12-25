@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
+        "tandf.co.uk",
         "tandfonline.com",
         "taylorandfrancis.com",
-        "taylorfrancis.com",
-        "tandf.co.uk"
+        "taylorfrancis.com"
       ]
     }
   ]

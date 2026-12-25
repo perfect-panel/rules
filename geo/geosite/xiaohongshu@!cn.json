@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "rednote.com",
         "rednote.com.my",
+        "rednote.com",
         "rednotecdn.com"
       ]
     }

@@ -7,11 +7,11 @@
         "dev-theguardian.com",
         "gu-web.net",
         "guardianapis.com",
-        "theguardian.com",
-        "theguardiandns.com",
         "guardianapps.co.uk",
         "guim.co.uk",
-        "guimcode.co.uk"
+        "guimcode.co.uk",
+        "theguardian.com",
+        "theguardiandns.com"
       ]
     }
   ]

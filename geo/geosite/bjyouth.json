@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
+        "bjyouth.gov.cn",
         "bjyouth.net",
         "sqqnh.cn",
-        "sqqnh.org",
-        "bjyouth.gov.cn"
+        "sqqnh.org"
       ]
     }
   ]

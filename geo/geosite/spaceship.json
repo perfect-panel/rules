@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "spaceship.com",
-        "spacemail.com"
+        "spacemail.com",
+        "spaceship.com"
       ]
     }
   ]

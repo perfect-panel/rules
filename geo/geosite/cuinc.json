@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "cuinc.tw",
-        "cuinc.oen.tw"
+        "cuinc.oen.tw",
+        "cuinc.tw"
       ]
     }
   ]

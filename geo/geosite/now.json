@@ -3,12 +3,12 @@
   "rules": [
     {
       "domain_suffix": [
-        "now.com",
-        "nowe.com",
-        "nowe.hk",
-        "now-tv.com",
         "now-ashare.com",
-        "now.com.hk"
+        "now-tv.com",
+        "now.com",
+        "now.com.hk",
+        "nowe.com",
+        "nowe.hk"
       ]
     }
   ]

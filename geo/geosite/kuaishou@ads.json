@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain": [
+        "apilog-web.acfun.cn",
         "log-sdk.gifshow.com",
-        "wlog.kuaishou.com",
-        "apilog-web.acfun.cn"
+        "wlog.kuaishou.com"
       ],
       "domain_suffix": [
         "adbkwai.com",

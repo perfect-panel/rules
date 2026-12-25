@@ -5,10 +5,10 @@
       "domain": "drivers.amd.com",
       "domain_suffix": [
         "amd.com",
+        "amd.com.cn",
         "amdfanstore.com",
         "amdgaming.com",
-        "radeon.com",
-        "amd.com.cn"
+        "radeon.com"
       ]
     }
   ]

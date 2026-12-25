@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "theworld.cn",
-        "woxihuan.com",
+        "360-api.cn",
+        "360-g.cn",
         "360-g.net",
         "360-game.net",
         "360pay.cn",
@@ -15,19 +15,19 @@
         "qiku.com",
         "qikucdn.com",
         "starworldgames.com",
-        "360-g.cn",
+        "theworld.cn",
+        "warsaga.cn",
         "wggames.cn",
-        "360-api.cn",
         "worldofship.cn",
         "worldoftank.cn",
         "worldoftanks.cn",
-        "yiwanzhushou.com",
+        "worldoftanks.com.cn",
         "wotgame.cn",
         "wowsgame.cn",
-        "warsaga.cn",
+        "woxihuan.com",
         "wztsy.cn",
         "wztsy.com",
-        "worldoftanks.com.cn"
+        "yiwanzhushou.com"
       ]
     }
   ]

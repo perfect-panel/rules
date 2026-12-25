@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "openweathermap.org",
-        "openweather.co.uk"
+        "openweather.co.uk",
+        "openweathermap.org"
       ]
     }
   ]

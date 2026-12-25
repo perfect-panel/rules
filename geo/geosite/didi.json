@@ -3,18 +3,18 @@
   "rules": [
     {
       "domain_suffix": [
+        "didi-food.com",
         "didi.cn",
         "didialift.com",
+        "didiaustralia.blog",
         "didichuxing.com",
+        "didiglobal.com",
+        "didimobility.co.jp",
         "didistatic.com",
-        "udache.com",
-        "xiaojukeji.com",
         "diditaxi.com.cn",
         "hongyibo.com.cn",
-        "didi-food.com",
-        "didiaustralia.blog",
-        "didiglobal.com",
-        "didimobility.co.jp"
+        "udache.com",
+        "xiaojukeji.com"
       ]
     }
   ]

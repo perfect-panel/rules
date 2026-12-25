@@ -3,19 +3,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "hkt",
-        "hkt.com",
+        "1010.com.hk",
         "esmarthealth.com",
         "hkcsl.com",
+        "hkt",
         "hkt-enterprise.com",
         "hkt-eye.com",
+        "hkt.com",
         "hkteducation.com",
         "hktpremier.com",
         "hktshop.com",
         "netvigator.com",
-        "uhub.com",
-        "1010.com.hk",
-        "theclub.com.hk"
+        "theclub.com.hk",
+        "uhub.com"
       ]
     }
   ]

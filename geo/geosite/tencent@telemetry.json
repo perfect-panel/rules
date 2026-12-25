@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "badjs.weixinbridge.com",
         "beacon.cdn.qq.com",
         "beacon.qq.com",
         "beaconcdn.qq.com",
@@ -10,17 +11,16 @@
         "bugly.qq.com",
         "htrace.wetvinfo.com",
         "log.tbs.qq.com",
+        "monitor.music.qq.com",
         "monitor.uu.qq.com",
         "mtrace.qq.com",
         "report.qqweb.qq.com",
+        "report.tencentmusic.com",
         "rmonitor.qq.com",
         "sngmta.qq.com",
-        "tpstelemetry.tencent.com",
-        "trace.qq.com",
-        "monitor.music.qq.com",
-        "report.tencentmusic.com",
         "stat.y.qq.com",
-        "badjs.weixinbridge.com"
+        "tpstelemetry.tencent.com",
+        "trace.qq.com"
       ]
     }
   ]

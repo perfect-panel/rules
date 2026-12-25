@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "typesquare.com",
-        "morisawa.co.jp"
+        "morisawa.co.jp",
+        "typesquare.com"
       ]
     }
   ]

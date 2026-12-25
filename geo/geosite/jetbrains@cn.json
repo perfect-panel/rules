@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "jetbrains.com.cn",
-        "cdn.jetbrains.com"
+        "cdn.jetbrains.com",
+        "jetbrains.com.cn"
       ]
     }
   ]

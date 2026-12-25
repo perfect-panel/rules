@@ -3,13 +3,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "coze.com",
-        "marscode.com",
-        "trae.ai",
         "cici.com",
         "ciciai.com",
         "ciciaicdn.com",
-        "dola.com"
+        "coze.com",
+        "dola.com",
+        "marscode.com",
+        "trae.ai"
       ]
     }
   ]

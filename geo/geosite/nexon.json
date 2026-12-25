@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
+        "nexon.co.jp",
         "nexon.com",
         "nexon.io",
         "nexon.net",
-        "nexon.co.jp",
         "nexoncdn.co.kr",
         "nexongames.co.kr"
       ]

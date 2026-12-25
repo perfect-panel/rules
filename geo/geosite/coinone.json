@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "coinone.co.kr",
         "coinonecore.com",
-        "coinonecorp.com",
-        "coinone.co.kr"
+        "coinonecorp.com"
       ]
     }
   ]

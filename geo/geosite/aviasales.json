@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "avs.io",
+        "aviasales.com",
         "aviasales.ru",
-        "aviasales.com"
+        "avs.io"
       ]
     }
   ]

@@ -4,11 +4,11 @@
     {
       "domain": "www.quora.com.cdn.cloudflare.net",
       "domain_suffix": [
+        "poe.com",
+        "poecdn.net",
         "qr.ae",
         "quora.com",
-        "quoracdn.net",
-        "poe.com",
-        "poecdn.net"
+        "quoracdn.net"
       ]
     }
   ]

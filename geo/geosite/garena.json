@@ -9,6 +9,8 @@
         "dlmobilegarena-a.akamaihd.net"
       ],
       "domain_suffix": [
+        "garena.co.id",
+        "garena.co.th",
         "garena.com",
         "garena.live",
         "garena.my",
@@ -18,9 +20,7 @@
         "garena.tw",
         "garena.vn",
         "garenanow.com",
-        "seagroup.com",
-        "garena.co.id",
-        "garena.co.th"
+        "seagroup.com"
       ]
     }
   ]

@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "illusion.jp",
-        "illusion.co.jp"
+        "illusion.co.jp",
+        "illusion.jp"
       ]
     }
   ]

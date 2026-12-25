@@ -3,17 +3,17 @@
   "rules": [
     {
       "domain": [
-        "publicca.googleapis.com",
-        "preprod-publicca.googleapis.com",
-        "clients1.google.com",
-        "pki.google.com",
-        "pki-goog.l.google.com",
         "c.pki.goog",
-        "i.pki.goog",
-        "o.pki.goog",
+        "clients1.google.com",
         "crl.pki.goog",
         "crls.pki.goog",
-        "ocsp.pki.goog"
+        "i.pki.goog",
+        "o.pki.goog",
+        "ocsp.pki.goog",
+        "pki-goog.l.google.com",
+        "pki.google.com",
+        "preprod-publicca.googleapis.com",
+        "publicca.googleapis.com"
       ],
       "domain_suffix": "pki.goog"
     }

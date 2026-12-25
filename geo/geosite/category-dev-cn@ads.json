@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "badjs.weixinbridge.com",
         "ads.unitychina.cn",
+        "badjs.weixinbridge.com",
         "splash-ads.cdn.unity.cn",
         "splash-ads.unitychina.cn",
         "unityads.unity.cn",

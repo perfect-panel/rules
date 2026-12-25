@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "tongfangpc.com",
         "mechrevo.com",
-        "thtf.com.cn"
+        "thtf.com.cn",
+        "tongfangpc.com"
       ]
     }
   ]

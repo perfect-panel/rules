@@ -4,8 +4,8 @@
     {
       "domain_suffix": [
         "grazie.ai",
-        "jetbrains.ai",
-        "grazie.aws.intellij.net"
+        "grazie.aws.intellij.net",
+        "jetbrains.ai"
       ]
     }
   ]

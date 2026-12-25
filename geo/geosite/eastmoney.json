@@ -3,14 +3,14 @@
   "rules": [
     {
       "domain_suffix": [
+        "1234567.com.cn",
         "18.cn",
+        "18.com.cn",
         "dfcfw.com",
         "eastmoney.com",
         "eastmoneyfutures.com",
-        "1234567.com.cn",
-        "18.com.cn",
-        "guba.com.cn",
-        "emsec.hk"
+        "emsec.hk",
+        "guba.com.cn"
       ]
     }
   ]

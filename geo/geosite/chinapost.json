@@ -3,26 +3,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "chnppmuseum.com",
-        "chinapost.cn",
-        "postmail.cn",
+        "11183.com.cn",
         "11185.cn",
-        "ulecdn.com",
         "chinapost-life.com",
-        "ule.com",
-        "youcash.com",
-        "ctvpost.com",
-        "chinapostnews.cn",
-        "cptu.cn",
-        "cnpsec.com",
-        "psbc.com",
-        "cptu.org.cn",
-        "postoa.com.cn",
+        "chinapost.cn",
         "chinapost.com.cn",
-        "chinapostnews.com.cn",
         "chinapostdaily.com.cn",
+        "chinapostnews.cn",
+        "chinapostnews.com.cn",
+        "chnppmuseum.com",
+        "cnpsec.com",
+        "cptu.cn",
+        "cptu.org.cn",
+        "ctvpost.com",
         "ems.com.cn",
-        "11183.com.cn"
+        "postmail.cn",
+        "postoa.com.cn",
+        "psbc.com",
+        "ule.com",
+        "ulecdn.com",
+        "youcash.com"
       ]
     }
   ]

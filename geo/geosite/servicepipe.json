@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "servicepipe.tech",
-        "servicepipe.ru"
+        "servicepipe.ru",
+        "servicepipe.tech"
       ]
     }
   ]

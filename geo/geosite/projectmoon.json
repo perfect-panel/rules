@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
-        "projectmoon.studio",
         "limbuscompany.global",
         "limbuscompanyapi.com",
-        "limbuscompanycdn.org"
+        "limbuscompanycdn.org",
+        "projectmoon.studio"
       ]
     }
   ]

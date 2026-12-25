@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "cloudflareinsights.com",
-        "cloudflareinsights-cn.com"
+        "cloudflareinsights-cn.com",
+        "cloudflareinsights.com"
       ]
     }
   ]

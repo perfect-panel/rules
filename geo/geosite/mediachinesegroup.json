@@ -3,27 +3,27 @@
   "rules": [
     {
       "domain_suffix": [
-        "mingpaomonthly.com",
-        "mpweekly.com",
-        "mings-fashion.com",
-        "sinchew.my",
-        "mings.hk",
+        "chinapress.com.my",
         "enanyang.my",
-        "omghk.com",
-        "yzzk.com",
+        "guangming.com.my",
+        "mediachinese.com",
         "mingpao.com",
         "mingpaocanada.com",
-        "mysinchew.com",
+        "mingpaomonthly.com",
         "mingpaotor.com",
-        "mediachinese.com",
+        "mingpaovan.com",
+        "mings-fashion.com",
+        "mings.hk",
         "mingshengbao.com",
         "mingwatch.com",
         "mpfinance.com",
-        "mingpaovan.com",
-        "guangming.com.my",
-        "chinapress.com.my",
+        "mpweekly.com",
+        "mysinchew.com",
+        "omghk.com",
+        "sinchew.com.my",
+        "sinchew.my",
         "soccerfanz.com.my",
-        "sinchew.com.my"
+        "yzzk.com"
       ]
     }
   ]

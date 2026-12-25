@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "dmm.co.jp",
         "dmmrex.com",
-        "fanza.jp",
-        "dmm.co.jp"
+        "fanza.jp"
       ]
     }
   ]

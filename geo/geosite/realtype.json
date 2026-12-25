@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "realtype.jp",
-        "realtype.co.jp"
+        "realtype.co.jp",
+        "realtype.jp"
       ]
     }
   ]

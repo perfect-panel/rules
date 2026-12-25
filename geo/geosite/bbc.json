@@ -22,17 +22,17 @@
       "domain_suffix": [
         "bbc",
         "bbc-reporting-api.app",
-        "bbcverticals.com",
+        "bbc.co.uk",
         "bbc.com",
         "bbc.in",
-        "bbcpersian.com",
+        "bbc.mp-pxcdn.com",
         "bbc.net.uk",
+        "bbcfmt.s.llnwi.net",
         "bbci.co.uk",
         "bbcmedia.co.uk",
-        "bbc.mp-pxcdn.com",
-        "bbc.co.uk",
-        "bidi.net.uk",
-        "bbcfmt.s.llnwi.net"
+        "bbcpersian.com",
+        "bbcverticals.com",
+        "bidi.net.uk"
       ]
     }
   ]

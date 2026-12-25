@@ -3,6 +3,11 @@
   "rules": [
     {
       "domain_suffix": [
+        "adguard-dns.com",
+        "adguard-dns.io",
+        "adguard-mail.com",
+        "adguard-vpn.com",
+        "adguard-vpn.online",
         "adguard.app",
         "adguard.com",
         "adguard.info",
@@ -11,17 +16,12 @@
         "adguardaccount.com",
         "adguardaccount.net",
         "adguardcdn.com",
+        "adguardvpn.com",
         "adtidy.net",
         "adtidy.org",
         "agrd.eu",
         "agrd.io",
-        "adguard-dns.com",
-        "adguard-dns.io",
-        "adguard-mail.com",
-        "mask.me",
-        "adguard-vpn.com",
-        "adguard-vpn.online",
-        "adguardvpn.com"
+        "mask.me"
       ]
     }
   ]

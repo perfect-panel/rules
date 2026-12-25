@@ -3,14 +3,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "libgen.life",
+        "gen.lib.rus.ec",
         "libgen.fun",
-        "library.lol",
         "libgen.is",
+        "libgen.life",
         "libgen.me",
         "libgen.rs",
         "libgen.st",
-        "gen.lib.rus.ec"
+        "library.lol"
       ]
     }
   ]

@@ -2,15 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "edu.tinkoff.ru",
-        "education.tbank.ru"
-      ],
       "domain_suffix": [
-        "xn----7sbhmncai5a0arm7c1e.xn--p1ai",
-        "xn----8sbkfzespdwig.xn--p1ai",
-        "xn----8sbwjbxyd.xn--p1ai",
-        "xn--90aifd0azb.xn--p1acf",
         "2w.ru",
         "4c.ru",
         "4epenaxa.com",
@@ -22,7 +14,9 @@
         "capitalt.ru",
         "cardsmobile.ru",
         "cdn-tinkoff.ru",
+        "centraluniversity.ru",
         "codeseason.by",
+        "cu.ru",
         "custody.ru",
         "data-tscbank.ru",
         "deltacredit.ru",
@@ -51,6 +45,7 @@
         "my-tbank.ru",
         "phoenix-ca.ru",
         "private-banking.ru",
+        "prodcontest.com",
         "rbcollect.ru",
         "rbcredit.ru",
         "rf-sim-mobile.ru",
@@ -97,6 +92,7 @@
         "tcsbank.ru",
         "tdev.by",
         "time-messenger.ru",
+        "tinkoff-edu.ru",
         "tinkoff-group.com",
         "tinkoff.ai",
         "tinkoff.ru",
@@ -111,14 +107,14 @@
         "tpension.ru",
         "travel-tec.ru",
         "unidraw.io",
+        "xn----7sbhmncai5a0arm7c1e.xn--p1ai",
+        "xn----8sbkfzespdwig.xn--p1ai",
+        "xn----8sbwjbxyd.xn--p1ai",
         "xn--90aifd0az.shop",
+        "xn--90aifd0azb.xn--p1acf",
         "xn--b1aechhj6bof8g5a.site",
         "xn--d1abkf4ap.fun",
-        "xn--h1ao.site",
-        "centraluniversity.ru",
-        "cu.ru",
-        "prodcontest.com",
-        "tinkoff-edu.ru"
+        "xn--h1ao.site"
       ]
     }
   ]

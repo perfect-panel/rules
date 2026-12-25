@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "mapbox.com",
-        "mapbox.cn"
+        "mapbox.cn",
+        "mapbox.com"
       ]
     }
   ]

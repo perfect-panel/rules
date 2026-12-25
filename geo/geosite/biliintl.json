@@ -3,17 +3,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "bstarstatic.com",
+        "api.global.bilibili.com",
+        "apm-misaka.biliapi.net",
+        "app.global.bilibili.com",
         "bilibili.tv",
         "biliintl.com",
-        "upos-bstar1-mirrorakam.akamaized.net",
-        "apm-misaka.biliapi.net",
+        "bstarstatic.com",
         "p-bstarstatic.akamaized.net",
         "upos-bstar-mirrorakam.akamaized.net",
-        "upos-sz-mirrorcosbstar1.bilivideo.com",
+        "upos-bstar1-mirrorakam.akamaized.net",
         "upos-sz-mirroralibstar1.bilivideo.com",
-        "app.global.bilibili.com",
-        "api.global.bilibili.com"
+        "upos-sz-mirrorcosbstar1.bilivideo.com"
       ]
     }
   ]

@@ -3,15 +3,15 @@
   "rules": [
     {
       "domain_suffix": [
-        "cbn.cn",
-        "ahitv.com",
-        "cqccn.com",
-        "sc96655.com",
-        "isxtv.com",
-        "sdgdwljt.com",
         "10099.com.cn",
+        "ahitv.com",
+        "cbn.cn",
+        "cqccn.com",
         "gcable.com.cn",
-        "mnc015.mcc460.pub.3gppnetwork.org"
+        "isxtv.com",
+        "mnc015.mcc460.pub.3gppnetwork.org",
+        "sc96655.com",
+        "sdgdwljt.com"
       ]
     }
   ]

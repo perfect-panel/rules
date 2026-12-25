@@ -4,11 +4,11 @@
     {
       "domain": [
         "sentry-ng.g.smailru.net",
-        "srch-telemeter10.g.smailru.net",
         "sentry.dev-my.com",
         "sentry.dev-my.games",
         "sentry.rustore.ru",
         "sentry.viqeo.tv",
+        "srch-telemeter10.g.smailru.net",
         "stats.dahlmessenger.com",
         "stats.dev.telega.info",
         "stats.rustore.ru",
@@ -17,8 +17,8 @@
       ],
       "domain_suffix": [
         "apptracer.ru",
-        "metrics.viqeo.tv",
-        "log.dzen.ru"
+        "log.dzen.ru",
+        "metrics.viqeo.tv"
       ]
     }
   ]

@@ -3,11 +3,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "chinatowercom.cn",
         "china-tower.com",
-        "tower0788.com",
+        "chinatowercom.cn",
+        "tower.com.cn",
         "tower0788.cn",
-        "tower.com.cn"
+        "tower0788.com"
       ]
     }
   ]

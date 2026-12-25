@@ -3,20 +3,20 @@
   "rules": [
     {
       "domain_suffix": [
-        "ifastgp.com",
-        "fundsupermart.com",
-        "ifastcorp.com",
-        "ifastgb.com",
         "fsmone.com",
-        "ifastnetwork.com",
-        "ifasttv.com",
         "fsmone.com.hk",
         "fsmone.com.my",
+        "fundsupermart.com",
         "ifastcapital.com.my",
-        "ifastfinancial.com.hk",
+        "ifastcorp.com",
         "ifastfinancial.co.in",
+        "ifastfinancial.com.hk",
+        "ifastgb.com",
+        "ifastgp.com",
         "ifastgp.com.hk",
-        "ifastps.com.cn"
+        "ifastnetwork.com",
+        "ifastps.com.cn",
+        "ifasttv.com"
       ]
     }
   ]

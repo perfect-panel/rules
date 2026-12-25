@@ -3,16 +3,16 @@
   "rules": [
     {
       "domain": [
+        "adeventtracker.spotify.com",
+        "adstudio-assets.scdn.co",
         "audio-ak-spotify-com.akamaized.net",
         "audio4-ak-spotify-com.akamaized.net",
+        "bloodhound.spotify.com",
         "cdn-spotify-experiments.conductrics.com",
         "heads-ak-spotify-com.akamaized.net",
         "heads4-ak-spotify-com.akamaized.net",
         "spotify.map.fastly.net",
-        "spotify.map.fastlylb.net",
-        "adeventtracker.spotify.com",
-        "adstudio-assets.scdn.co",
-        "bloodhound.spotify.com"
+        "spotify.map.fastlylb.net"
       ],
       "domain_suffix": [
         "byspotify.com",
@@ -22,6 +22,7 @@
         "spoti.fi",
         "spotify-everywhere.com",
         "spotify.com",
+        "spotify.com.edgesuite.net",
         "spotify.design",
         "spotify.link",
         "spotifycdn.com",
@@ -31,8 +32,7 @@
         "spotifyforbrands.com",
         "spotifyforvendors.com",
         "spotifyjobs.com",
-        "tospotify.com",
-        "spotify.com.edgesuite.net"
+        "tospotify.com"
       ]
     }
   ]

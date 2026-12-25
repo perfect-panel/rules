@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "goqsystem.com",
-        "goq.co.jp"
+        "goq.co.jp",
+        "goqsystem.com"
       ]
     }
   ]

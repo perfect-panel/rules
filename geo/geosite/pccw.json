@@ -3,38 +3,37 @@
   "rules": [
     {
       "domain": [
-        "api.viu.now.com",
-        "dfp6rglgjqszk.cloudfront.net",
         "d1k2us671qcoau.cloudfront.net",
-        "d2anahhhmp1ffz.cloudfront.net"
+        "d2anahhhmp1ffz.cloudfront.net",
+        "dfp6rglgjqszk.cloudfront.net"
       ],
       "domain_suffix": [
-        "hkt",
-        "pccw",
-        "hktpremier.com",
-        "hkcsl.com",
-        "moov.hk",
-        "pccwglobal.com",
-        "hkt.com",
+        "1010.com.hk",
         "esmarthealth.com",
-        "hktshop.com",
+        "hkcsl.com",
+        "hkt",
         "hkt-enterprise.com",
         "hkt-eye.com",
+        "hkt.com",
         "hkteducation.com",
-        "pccwsolutions.com",
-        "pccw.com",
-        "now.com",
-        "uhub.com",
-        "viu.com",
-        "viu.tv",
+        "hktpremier.com",
+        "hktshop.com",
+        "moov.hk",
         "netvigator.com",
+        "now-ashare.com",
+        "now-tv.com",
+        "now.com",
+        "now.com.hk",
         "nowe.com",
         "nowe.hk",
-        "now-tv.com",
-        "now-ashare.com",
-        "now.com.hk",
+        "pccw",
+        "pccw.com",
+        "pccwglobal.com",
+        "pccwsolutions.com",
         "theclub.com.hk",
-        "1010.com.hk"
+        "uhub.com",
+        "viu.com",
+        "viu.tv"
       ],
       "domain_regex": "^ewcdn[0-9]+\\.nowe\\.com$"
     }

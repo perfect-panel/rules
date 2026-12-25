@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "ymtc.com",
         "ymtc.cn",
+        "ymtc.com",
         "ymtc.com.cn"
       ]
     }

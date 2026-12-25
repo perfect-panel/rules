@@ -10,10 +10,10 @@
         "visor.sberbank.ru"
       ],
       "domain_suffix": [
-        "neon.click",
-        "sbermarketing.ru",
         "ads.sber.ru",
-        "clickstream.sberbank.ru"
+        "clickstream.sberbank.ru",
+        "neon.click",
+        "sbermarketing.ru"
       ]
     }
   ]

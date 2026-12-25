@@ -7,10 +7,7 @@
         "firebase-settings.crashlytics.com",
         "update.crashlytics.com"
       ],
-      "domain_suffix": [
-        "cloudflareinsights-cn.com",
-        "cloudflareinsights-cn.com"
-      ]
+      "domain_suffix": "cloudflareinsights-cn.com"
     }
   ]
 }

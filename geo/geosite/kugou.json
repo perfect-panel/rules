@@ -3,6 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "ads.service.kugou.com",
+        "adserviceretry.kglink.cn",
+        "adserviceretry.kugou.com",
         "fanxingliveshow.com",
         "kgimg.com",
         "kglink.cn",
@@ -18,10 +21,7 @@
         "kugousenior.com",
         "kugoustore.com",
         "kugouvoice.com",
-        "kugouyouth.com",
-        "ads.service.kugou.com",
-        "adserviceretry.kglink.cn",
-        "adserviceretry.kugou.com"
+        "kugouyouth.com"
       ]
     }
   ]

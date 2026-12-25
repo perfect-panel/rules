@@ -3,8 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "louisvuitton.com",
         "louisvuitton.cn",
+        "louisvuitton.com",
         "lvcampaign.com"
       ]
     }

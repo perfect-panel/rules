@@ -3,12 +3,12 @@
   "rules": [
     {
       "domain_suffix": [
+        "heavenlywind.cc",
         "ldmnq.com",
         "lsplayer.com",
-        "yeshen.com",
-        "heavenlywind.cc",
+        "rpglogs.cn",
         "steampp.net",
-        "rpglogs.cn"
+        "yeshen.com"
       ]
     }
   ]

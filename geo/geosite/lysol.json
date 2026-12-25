@@ -3,15 +3,15 @@
   "rules": [
     {
       "domain_suffix": [
+        "lizol.co.in",
         "lysol.ca",
         "lysol.cl",
-        "lysol.com",
-        "lysol.net",
-        "lizol.co.in",
-        "lysol.co.cr",
-        "lysol.com.mx",
         "lysol.cn",
-        "lysol.com.cn"
+        "lysol.co.cr",
+        "lysol.com",
+        "lysol.com.cn",
+        "lysol.com.mx",
+        "lysol.net"
       ]
     }
   ]

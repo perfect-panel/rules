@@ -3,13 +3,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "bloomberg",
         "bbgevent.com",
         "bbhub.io",
         "bbthat.com",
         "bgov.com",
+        "bloomberg",
         "bloomberg.cn",
+        "bloomberg.co.jp",
+        "bloomberg.co.kr",
         "bloomberg.com",
+        "bloomberg.com.br",
         "bloomberg.fm",
         "bloomberg.tv",
         "bloombergapps.com",
@@ -60,10 +63,7 @@
         "newenergyfinance.com",
         "quicktake.video",
         "techatbloomberg.com",
-        "tictoc.video",
-        "bloomberg.co.jp",
-        "bloomberg.co.kr",
-        "bloomberg.com.br"
+        "tictoc.video"
       ]
     }
   ]

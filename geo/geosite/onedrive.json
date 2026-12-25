@@ -3,27 +3,17 @@
   "rules": [
     {
       "domain_suffix": [
-        "onedrive",
-        "onedriveupdater",
-        "sharepointonline.com",
-        "microsoftpersonalcontent.com",
-        "onedrive.com",
-        "sharepoint.cn",
-        "livefilestore.com",
-        "sharepoint.com",
         "1drv.com",
-        "storage.msn.com",
-        "spoprod-a.akamaihd.net",
-        "storage.live.com",
-        "oneclient.sfx.ms",
-        "photos.live.com",
+        "1drv.ms",
+        "livefilestore.com",
+        "onedrive.co",
+        "onedrive.co.uk",
+        "onedrive.com",
+        "onedrive.eu",
         "onedrive.live.com",
-        "skydrive.wns.windows.com"
-      ],
-      "domain_keyword": [
-        "1drv",
-        "onedrive",
-        "skydrive"
+        "onedrive.net",
+        "onedrive.org",
+        "storage.live.com"
       ]
     }
   ]

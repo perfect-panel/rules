@@ -3,19 +3,19 @@
   "rules": [
     {
       "domain_suffix": [
-        "aiqicha.com",
-        "qyyjt.cn",
-        "x315.com",
-        "xcc.cn",
-        "xinchacha.com",
+        "aiqicha.baidu.com",
         "aiqicha.cn",
-        "qichamao.com",
+        "aiqicha.com",
+        "jindidata.com",
         "qcc.com",
         "qichacha.com",
+        "qichamao.com",
         "qixin.com",
-        "jindidata.com",
+        "qyyjt.cn",
         "tianyancha.com",
-        "aiqicha.baidu.com"
+        "x315.com",
+        "xcc.cn",
+        "xinchacha.com"
       ]
     }
   ]

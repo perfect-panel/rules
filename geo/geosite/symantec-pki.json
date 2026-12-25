@@ -3,10 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
+        "pki.symantec.com",
         "symauth.com",
         "symcb.com",
         "symcd.com",
-        "pki.symantec.com",
         "ws.symantec.com"
       ]
     }

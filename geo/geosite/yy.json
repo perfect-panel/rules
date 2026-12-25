@@ -3,11 +3,11 @@
   "rules": [
     {
       "domain_suffix": [
+        "duowan.com",
+        "dwstatic.com",
         "yy.com",
         "yyeshop.cn",
-        "yystatic.com",
-        "duowan.com",
-        "dwstatic.com"
+        "yystatic.com"
       ]
     }
   ]

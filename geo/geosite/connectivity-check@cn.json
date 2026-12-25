@@ -3,15 +3,15 @@
   "rules": [
     {
       "domain": [
-        "www.gstatic.com",
-        "connectivitycheck.platform.hihonorcloud.com",
-        "connectivitycheck.platform.hicloud.com",
-        "connect.rom.miui.com",
         "conn1.oppomobile.com",
         "conn2.oppomobile.com",
-        "www.qualcomm.cn",
+        "connect.rom.miui.com",
         "connectivity.samsung.com.cn",
-        "wifi.vivo.com.cn"
+        "connectivitycheck.platform.hicloud.com",
+        "connectivitycheck.platform.hihonorcloud.com",
+        "wifi.vivo.com.cn",
+        "www.gstatic.com",
+        "www.qualcomm.cn"
       ],
       "domain_suffix": "captive.apple.com"
     }

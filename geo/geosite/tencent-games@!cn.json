@@ -3,9 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "tencentgames.com",
         "levelinfinite.com",
-        "nikke-en.com"
+        "nikke-en.com",
+        "tencentgames.com"
       ]
     }
   ]

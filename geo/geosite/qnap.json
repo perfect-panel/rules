@@ -3,14 +3,14 @@
   "rules": [
     {
       "domain_suffix": [
-        "myqnapcloud.com",
-        "qlink.to",
-        "qnap.com",
-        "qnapsupport.net",
         "mycloudnas.com",
         "myqnapcloud.cn",
+        "myqnapcloud.com",
+        "qlink.to",
         "qlinkto.cn",
-        "qnap.com.cn"
+        "qnap.com",
+        "qnap.com.cn",
+        "qnapsupport.net"
       ]
     }
   ]

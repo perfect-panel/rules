@@ -3,7 +3,12 @@
   "rules": [
     {
       "domain_suffix": [
+        "aparat.com",
+        "aparatkids.com",
+        "aparatsport.com",
         "cinematicket.org",
+        "filimo.com",
+        "filimo.school",
         "filmnet.ir",
         "irib.ir",
         "iribtv.ir",
@@ -25,12 +30,7 @@
         "tmk.ir",
         "tv3.ir",
         "tv5.ir",
-        "tv7.ir",
-        "aparat.com",
-        "aparatkids.com",
-        "aparatsport.com",
-        "filimo.com",
-        "filimo.school"
+        "tv7.ir"
       ]
     }
   ]

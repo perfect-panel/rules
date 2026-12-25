@@ -4,18 +4,18 @@
     {
       "domain_suffix": [
         "amplifi.com",
-        "frontrow.com",
-        "ubncloud.com",
-        "ui.com",
-        "uisp.com",
-        "wifiman.com",
         "amplifi.com.cn",
+        "frontrow.com",
         "frontrow.com.cn",
-        "ubnt.com",
+        "ubncloud.com",
         "ubnt.com.cn",
+        "ubnt.com",
+        "ui.com",
         "ui.com.cn",
+        "uisp.com",
         "uum.com.cn",
-        "uwn.com"
+        "uwn.com",
+        "wifiman.com"
       ]
     }
   ]
