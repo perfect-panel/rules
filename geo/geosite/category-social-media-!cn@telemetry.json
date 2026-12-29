@@ -2,7 +2,10 @@
   "version": 2,
   "rules": [
     {
-      "domain": "stats.vk-portal.net"
+      "domain": [
+        "o30969.ingest.us.sentry.io",
+        "stats.vk-portal.net"
+      ]
     }
   ]
 }

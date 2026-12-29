@@ -718,7 +718,8 @@
         "xboxstudios.com",
         "xbx.lv",
         "yammer.com"
-      ]
+      ],
+      "domain_regex": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
     }
   ]
 }
