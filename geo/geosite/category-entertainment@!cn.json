@@ -11,6 +11,10 @@
         "roovza.skadsdk.appsflyersdk.com"
       ],
       "domain_suffix": [
+        "ads-api.tiktok.com",
+        "ads-sg.tiktok.com",
+        "ads.tiktok.com",
+        "analytics-sg.tiktok.com",
         "analytics.tiktok.com",
         "bytedapm.com",
         "muscdn.com",

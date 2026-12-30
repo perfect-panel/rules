@@ -2,7 +2,10 @@
   "version": 2,
   "rules": [
     {
-      "domain": "o30969.ingest.us.sentry.io",
+      "domain": [
+        "ads-api.twitter.com",
+        "o30969.ingest.us.sentry.io"
+      ],
       "domain_suffix": [
         "ads-twitter.com",
         "cms-twdigitalassets.com",

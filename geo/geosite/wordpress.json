@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "stats.wordpress.com",
+        "stats.wp.com"
+      ],
       "domain_suffix": [
         "videopress.com",
         "w.org",

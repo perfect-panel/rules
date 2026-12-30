@@ -9,9 +9,11 @@
         "disney.my.sentry.io"
       ],
       "domain_suffix": [
+        "ads-api.tiktok.com",
         "ads-pixiv.net",
+        "ads-sg.tiktok.com",
+        "ads.tiktok.com",
         "ads.youtube.com",
-        "analytics.tiktok.com",
         "insights-collector.gog.com",
         "log-upload-os.hoyoverse.com"
       ]

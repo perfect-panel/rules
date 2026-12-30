@@ -21,7 +21,9 @@
       ],
       "domain_suffix": [
         "ad.toutiao.com",
-        "analytics.tiktok.com",
+        "ads-api.tiktok.com",
+        "ads-sg.tiktok.com",
+        "ads.tiktok.com",
         "bds.snssdk.com",
         "byteadverts.com",
         "csjplatform.com",

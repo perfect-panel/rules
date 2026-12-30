@@ -5,12 +5,11 @@
       "domain": [
         "copilot-telemetry-service.githubusercontent.com",
         "copilot-telemetry.githubusercontent.com",
-        "dc.applicationinsights.azure.com",
         "dc.services.visualstudio.com",
-        "live.applicationinsights.azure.com",
         "rt.services.visualstudio.com"
       ],
       "domain_suffix": [
+        "applicationinsights.azure.com",
         "applicationinsights.io",
         "applicationinsights.net",
         "aria.ms",
@@ -19,7 +18,6 @@
         "cafe.github.com",
         "collector.github.com",
         "data.microsoft.com",
-        "in.applicationinsights.azure.com",
         "nelreports.net",
         "telemetry.microsoft.com"
       ]
